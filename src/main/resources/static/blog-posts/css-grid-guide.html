@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid 布局完全指南 - 张三的博客</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">张三</a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../resume.html">简历</a></li>
+        <li><a href="../blog.html">博客</a></li>
+        <li><a href="../portfolio.html">作品</a></li>
+        <li><a href="../contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container blog-post">
+    <h1>CSS Grid 布局完全指南</h1>
+    <p class="post-meta">2026 年 5 月 10 日 · 预计阅读 8 分钟</p>
+    <div class="post-content">
+      <p>CSS Grid 是二维布局系统，可以同时控制行和列，是创建复杂页面布局的最佳方案。</p>
+
+      <h2>基本概念</h2>
+      <p>Grid 容器通过 <code>display: grid</code> 创建，内部的子元素自动成为 grid item。</p>
+
+      <pre><code>.container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto;
+  gap: 16px;
+}</code></pre>
+
+      <h2>常用属性</h2>
+      <ul>
+        <li><code>grid-template-columns</code> / <code>grid-template-rows</code> — 定义列和行的尺寸</li>
+        <li><code>gap</code> — 网格间距</li>
+        <li><code>grid-column</code> / <code>grid-row</code> — 控制项目跨越的轨道</li>
+        <li><code>justify-items</code> / <code>align-items</code> — 项目对齐方式</li>
+      </ul>
+
+      <h2>实战：响应式卡片布局</h2>
+      <pre><code>.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}</code></pre>
+      <p>只用两行 CSS 就能实现自动适应屏幕宽度的响应式卡片布局，无需媒体查询。</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 张三. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

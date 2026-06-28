@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>深入理解 JavaScript 闭包 - 张三的博客</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">张三</a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../resume.html">简历</a></li>
+        <li><a href="../blog.html">博客</a></li>
+        <li><a href="../portfolio.html">作品</a></li>
+        <li><a href="../contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container blog-post">
+    <h1>深入理解 JavaScript 闭包</h1>
+    <p class="post-meta">2026 年 5 月 18 日 · 预计阅读 6 分钟</p>
+    <div class="post-content">
+      <p>闭包是 JavaScript 中最核心也最容易混淆的概念之一。简单说，<strong>闭包就是函数能够记住并访问其词法作用域中的变量，即使该函数在其词法作用域之外执行</strong>。</p>
+
+      <h2>一个简单的例子</h2>
+      <pre><code>function outer(x) {
+  return function inner(y) {
+    return x + y;
+  };
+}
+
+const add5 = outer(5);
+console.log(add5(3)); // 8</code></pre>
+      <p>这里 <code>inner</code> 函数引用了 <code>outer</code> 的参数 <code>x</code>，即使 <code>outer</code> 执行完毕，<code>inner</code> 仍然保留了 <code>x</code> 的引用——这就是闭包。</p>
+
+      <h2>实际应用</h2>
+      <ul>
+        <li><strong>数据私有化</strong>：通过闭包创建私有变量</li>
+        <li><strong>柯里化</strong>：将多参数函数转换为单参数函数链</li>
+        <li><strong>事件处理 / 回调</strong>：保留循环中的变量值</li>
+      </ul>
+
+      <h2>注意事项</h2>
+      <p>闭包会保持对外部变量的引用，可能导致内存泄漏。在不再需要时及时解除引用。</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 张三. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

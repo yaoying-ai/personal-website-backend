@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人主页 - 姚颖</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .main-wrap{
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      gap:28px;
+      min-height:calc(85vh - 60px);
+      padding:40px 20px;
+    }
+    .user-info{
+      text-align:center;
+    }
+    .user-info .avatar{
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      background:#e8e8ff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:80px;
+      margin:0 auto 20px;
+    }
+    .user-info .avatar img{
+      width:100%;
+      height:100%;
+      border-radius:50%;
+      object-fit:cover;
+    }
+    .user-info h1{
+      font-size:60px;
+      margin:0;
+      color:#222;
+    }
+    .user-info .desc{
+      font-size:22px;
+      color:#444;
+    }
+    .stats{
+      display:flex;
+      justify-content:center;
+      gap:24px;
+      margin:20px 0;
+    }
+    .stat-item{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+    .stat-num{
+      font-size:22px;
+      font-weight:700;
+      color:#705cff;
+    }
+    .stat-label{
+      font-size:13px;
+      color:#888;
+    }
+    .skill-group{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:8px;
+      margin:16px 0 20px;
+    }
+    .skill-tag{
+      background:#f0eeff;
+      color:#705cff;
+      padding:4px 14px;
+      border-radius:20px;
+      font-size:13px;
+      font-weight:500;
+    }
+    .link-group{
+      display:flex;
+      justify-content:center;
+      gap:16px;
+    }
+    .link-item{
+      color:#705cff;
+      text-decoration:none;
+      font-size:14px;
+      padding:6px 16px;
+      border:1px solid #705cff;
+      border-radius:20px;
+      transition:0.2s;
+    }
+    .link-item:hover{
+      background:#705cff;
+      color:#fff;
+    }
+    @media(max-width:768px){
+      .main-wrap{
+        flex-direction:column;
+        gap:30px;
+        padding:30px 20px;
+        min-height:auto;
+      }
+      .user-info h1{
+        font-size:40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">姚颖</a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="resume.html">简历</a></li>
+        <li><a href="blog.html">博客</a></li>
+        <li><a href="portfolio.html">作品</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="main-wrap">
+    <div class="user-info">
+      <div class="avatar"><img src="images/图片1.png" alt="姚颖"></div>
+      <h1>姚颖</h1>
+      <p class="desc">全栈开发者 / 开源爱好者</p>
+      <div class="stats">
+        <div class="stat-item"><span class="stat-num">12+</span><span class="stat-label">项目经验</span></div>
+        <div class="stat-item"><span class="stat-num">500+</span><span class="stat-label">Star</span></div>
+        <div class="stat-item"><span class="stat-num">3k+</span><span class="stat-label">粉丝</span></div>
+      </div>
+      <div class="skill-group">
+        <span class="skill-tag">Agent</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">LangChain4j</span>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Dify</span>
+        <span class="skill-tag">Vibe Coding</span>
+      </div>
+      <div class="link-group">
+        <a href="https://github.com/yaoying-ai" class="link-item">GitHub</a>
+        <a href="#" class="link-item">掘金</a>
+        <a href="blog.html" class="link-item">博客</a>
+        <a href="contact.html" class="link-item">邮箱</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 姚颖. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

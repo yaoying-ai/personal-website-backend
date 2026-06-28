@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>如何打造一个高效的开发环境 - 张三的博客</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">张三</a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../resume.html">简历</a></li>
+        <li><a href="../blog.html">博客</a></li>
+        <li><a href="../portfolio.html">作品</a></li>
+        <li><a href="../contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container blog-post">
+    <h1>如何打造一个高效的开发环境</h1>
+    <p class="post-meta">2026 年 5 月 25 日 · 预计阅读 5 分钟</p>
+    <div class="post-content">
+      <p>工欲善其事，必先利其器。一个好的开发环境不仅能提升效率，还能让编码过程更加愉悦。以下是我的全套配置方案。</p>
+
+      <h2>终端：Alacritty + zsh</h2>
+      <p>Alacritty 是目前最快的终端模拟器之一，配合 zsh + oh-my-zsh，支持语法高亮、自动补全和丰富的主题。</p>
+
+      <h2>编辑器：VS Code</h2>
+      <p>VS Code 凭借丰富的插件生态和优秀的性能，已经成为事实上的编辑器标准。我常用的插件包括：</p>
+      <ul>
+        <li>ESLint / Prettier — 代码格式统一</li>
+        <li>GitLens — Git 增强</li>
+        <li>Error Lens — 行内错误提示</li>
+        <li>Code Runner — 快速运行代码片段</li>
+      </ul>
+
+      <h2>包管理器</h2>
+      <p>前端使用 pnpm（速度快、节省磁盘），后端工具使用 Homebrew（macOS）或 Scoop（Windows）管理。</p>
+
+      <pre><code># macOS
+brew install node python go
+
+# Windows
+scoop install nodejs python go</code></pre>
+
+      <h2>Git 工作流</h2>
+      <p>采用 feature branch + rebase 策略，保持提交历史清晰。结合 `git alias` 简化常用操作。</p>
+
+      <pre><code>git config --global alias.co checkout
+git config --global alias.br branch
+git config --global alias.ci commit
+git config --global alias.st status</code></pre>
+
+      <p>以上就是我的开发环境配置，希望能给你一些启发。</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 张三. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
